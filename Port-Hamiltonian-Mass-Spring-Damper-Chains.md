@@ -15,10 +15,9 @@ Transfer Function <br>
 
 Downloads: <br>
 [MSD Chain N100](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN100.zip) <br>
-[MSD Chain N100](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN100.zip) <br>
-[MSD Chain N20000](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN100.zip) <br>
-[All MSD Chain Models](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/blob/main/.github/workflows/create_systems.yaml)
-</td>
+[MSD Chain N100](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN1000.zip) <br>
+[MSD Chain N20000](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN20000.zip) <br>
+[All MSD Chain Models](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/AllModels.zip)
 <td>
 
 <img width="500" style="float: right;" src="https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/blob/main/assets/gugercin.png">
