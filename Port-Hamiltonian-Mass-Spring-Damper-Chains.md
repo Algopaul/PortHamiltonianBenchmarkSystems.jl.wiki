@@ -12,7 +12,6 @@ hallo hallo hallo hallo hallo hallo hallo hallo hallo hallo hallo
 <td>
 
 Transfer Function
-
 <img src="https://render.githubusercontent.com/render/math?math=H(s) = B^T Q (sI-(J-R)Q)^{-1} B">
 
 Downloads :
