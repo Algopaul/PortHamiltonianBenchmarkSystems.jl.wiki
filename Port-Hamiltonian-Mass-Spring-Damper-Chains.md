@@ -1,11 +1,23 @@
 ***
 <table>
 <tr>
-<th> Gugercin 2009 [Bibfile](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/AllModels.zip) </th>
-<th> Transfer Function </th>
+<th>
+
+Description
+
+</th>
+<th> 
+
+Transfer Function
+
+</th>
 </tr>
 <tr>
 <td>
+
+Gugercin 2012
+[[Bibfile]](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/AllModels.zip) 
+
 
 Transfer Function <br>
 <img src="https://render.githubusercontent.com/render/math?math=H(s) = B^T Q (sI-(J-R)Q)^{-1} B">
