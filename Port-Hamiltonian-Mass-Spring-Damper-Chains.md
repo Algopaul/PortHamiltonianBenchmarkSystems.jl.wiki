@@ -45,7 +45,7 @@ Gug2012
 
 
 Transfer Function <br>
-<img src="https://render.githubusercontent.com/render/math?math=H(s) = (B %2B P)^T (sE-(J-R)Q)^{-1} (B-P) %2B S %2B N">
+<img src="https://render.githubusercontent.com/render/math?math=H(s) = (B %2B P)^T (sI-(J-R)Q)^{-1} (B-P) %2B S %2B N">
 
 
 [![Model Build](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/actions/workflows/create_systems.yaml/badge.svg)](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/actions/workflows/create_systems.yaml)
