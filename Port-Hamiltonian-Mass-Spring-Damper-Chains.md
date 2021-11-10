@@ -18,6 +18,7 @@ Downloads: <br>
 [MSD Chain N100](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN100.zip) <br>
 [MSD Chain N100](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN100.zip) <br>
 [MSD Chain N20000](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN100.zip)
+[All MSD Chain Models](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/blob/main/.github/workflows/create_systems.yaml)
 </td>
 <td>
 
