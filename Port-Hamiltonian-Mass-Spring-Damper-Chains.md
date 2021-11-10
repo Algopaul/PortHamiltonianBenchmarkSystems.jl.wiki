@@ -1,7 +1,4 @@
 ***
-We present a benchmark example from Gugercin 2009
-
-
 <table>
 <tr>
 <th> Gugercin 2009 </th>
