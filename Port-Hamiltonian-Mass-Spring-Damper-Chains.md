@@ -16,7 +16,7 @@ Transfer Function
 <td>
 
 Gug2012
-[[Bibfile]](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/blob/0c3d2196032a45451e45dc2d15b6ce100b4f8b7c/bibliography.tex#L1-L9) 
+[[Bibfile]](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/blob/7c7e588f9bd67ba4a5c67ac37768c9c43021e6e6/bibliography.tex#L9-L17) 
 
 
 Transfer Function <br>
