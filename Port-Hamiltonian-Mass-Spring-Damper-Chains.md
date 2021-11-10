@@ -11,8 +11,13 @@ hallo hallo hallo hallo hallo hallo hallo hallo hallo hallo hallo
 <tr>
 <td>
 
-Mass Spring Damper Chain
-[Model N100](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN100.zip)
+Transfer Function
+
+<img src="https://render.githubusercontent.com/render/math?math=H(s) = B^T Q (sI-(J-R)Q)^{-1} B">
+
+Downloads
+
+[MSD Chain N100](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN100.zip)
 </td>
 <td>
 
