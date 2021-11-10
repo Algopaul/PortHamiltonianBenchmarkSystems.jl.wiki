@@ -15,7 +15,7 @@ Transfer Function
 <tr>
 <td>
 
-Gugercin 2012
+Gug2012
 [[Bibfile]](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/AllModels.zip) 
 
 
