@@ -1,16 +1,8 @@
 ***
 <table>
 <tr>
-<th>
-
-Description
-
-</th>
-<th> 
-
-Transfer Function
-
-</th>
+<th> Description </th>
+<th> Transfer Function </th>
 </tr>
 <tr>
 <td>
