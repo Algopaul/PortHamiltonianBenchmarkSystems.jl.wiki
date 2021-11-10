@@ -1,7 +1,7 @@
 ***
 <table>
 <tr>
-<th> Gugercin 2009 </th>
+<th> Gugercin 2009 [Bibfile](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/AllModels.zip) </th>
 <th> Transfer Function </th>
 </tr>
 <tr>
