@@ -7,7 +7,7 @@
 <tr>
 <td>
 
-Gug2012
+MSD Chain used for PH-IRKA in Gug2012
 [[Bibfile]](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/blob/7c7e588f9bd67ba4a5c67ac37768c9c43021e6e6/bibliography.tex#L9-L17) 
 
 
