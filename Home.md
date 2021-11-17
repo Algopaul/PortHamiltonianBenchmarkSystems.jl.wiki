@@ -10,7 +10,7 @@
 ***
 ### Linear Port-Hamiltonian DAE models
 
-[Mass Spring Damper Chains](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/wiki/Port-Hamiltonian-Mass-Spring-Damper-Chains)
+[Poro-Elasticity Models](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/wiki/Poro-Elasticiy Model)
 
 [Generic RLC models](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/wiki/Port-Hamiltonian-Mass-Spring-Damper-Chains)
 
