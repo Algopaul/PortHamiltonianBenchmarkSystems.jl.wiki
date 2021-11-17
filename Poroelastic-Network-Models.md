@@ -40,7 +40,7 @@ Transfer Function <br>
 [Poro Model N320](https://nightly.link/Algopaul/PortHamiltonianBenchmarkSystems/workflows/create_poro_systems.yaml/main/PoroModelN320.zip) <br>
 [Poro Model N980](https://nightly.link/Algopaul/PortHamiltonianBenchmarkSystems/workflows/create_poro_systems.yaml/main/PoroModelN980.zip) <br>
 [Poro Model N1805](https://nightly.link/Algopaul/PortHamiltonianBenchmarkSystems/workflows/create_poro_systems.yaml/main/PoroModelN1805.zip) <br>
-[All Poro Models](https://nightly.link/Algopaul/PortHamiltonianBenchmarkSystems/workflows/create_poro_systems.yaml/main/PoroModelAllMat)
+[All Poro Models](https://nightly.link/Algopaul/PortHamiltonianBenchmarkSystems/workflows/create_poro_systems.yaml/main/PoroModelAllMat.zip)
 
 </td>
 <td>
@@ -49,7 +49,7 @@ Transfer Function <br>
 [Poro Model N320](https://nightly.link/Algopaul/PortHamiltonianBenchmarkSystems/workflows/create_poro_systems.yaml/main/PoroModelN320.zip) <br>
 [Poro Model N980](https://nightly.link/Algopaul/PortHamiltonianBenchmarkSystems/workflows/create_poro_systems.yaml/main/PoroModelN980.zip) <br>
 [Poro Model N1805](https://nightly.link/Algopaul/PortHamiltonianBenchmarkSystems/workflows/create_poro_systems.yaml/main/PoroModelN1805.zip) <br>
-[All Poro Models](https://nightly.link/Algopaul/PortHamiltonianBenchmarkSystems/workflows/create_poro_systems.yaml/main/PoroModelAllH5)
+[All Poro Models](https://nightly.link/Algopaul/PortHamiltonianBenchmarkSystems/workflows/create_poro_systems.yaml/main/PoroModelAllH5.zip)
 
 </td>
 
