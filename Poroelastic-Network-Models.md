@@ -23,8 +23,7 @@ where ...
 <tr>
 <td>
 
-Poroelastic Model used as MOR Benchmark in [Breiten2021](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/blob/7c7e588f9bd67ba4a5c67ac37768c9c43021e6e6/bibliography.tex#L9-L17) 
-
+Poroelastic Model used as MOR Benchmark in [Breiten2021](https://github.com/Algopaul/PortHamiltonianBenchmarkSystems/blob/1d8ecb13ec115f2e32852ebbcf4a318e7bcb7d94/bibliography.tex#L38-L45)
 
 Transfer Function <br>
 <img src="https://render.githubusercontent.com/render/math?math=H(s) = B^T (sE-(J-R))^{-1} B">
