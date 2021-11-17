@@ -16,25 +16,24 @@ Transfer Function <br>
 
 
 **Downloads:**<br>
-[![Model Build](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/actions/workflows/create_systems.yaml/badge.svg)](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/actions/workflows/create_systems.yaml)
-
+[![Gugercin MSD Build](https://github.com/Algopaul/PortHamiltonianBenchmarkSystems/actions/workflows/create_gugercin_msd_systems.yaml/badge.svg)](https://github.com/Algopaul/PortHamiltonianBenchmarkSystems/actions/workflows/create_gugercin_msd_systems.yaml)
 
 <table>
 <tr> <th> MAT </th> <th> HDF5 </th>
 <tr> <td>
 
-[MSD Chain N100](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN100Mat.zip) <br>
-[MSD Chain N1000](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN1000Mat.zip) <br>
-[MSD Chain N20000](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN20000Mat.zip) <br>
-[All MSD Chain Models](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/AllModelsMat.zip)
+[MSD Chain N100](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_gugercin_msd_systems.yaml/main/GugercinN100Mat.zip) <br>
+[MSD Chain N1000](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_gugercin_msd_systems.yaml/main/GugercinN1000Mat.zip) <br>
+[MSD Chain N20000](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_gugercin_msd_systems.yaml/main/GugercinN20000Mat.zip) <br>
+[All MSD Chain Models](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_gugercin_msd_systems.yaml/main/AllModelsMat.zip)
 
 </td>
 <td>
 
-[MSD Chain N100](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN100H5.zip) <br>
-[MSD Chain N1000](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN1000H5.zip) <br>
-[MSD Chain N20000](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/GugercinN20000H5.zip) <br>
-[All MSD Chain Models](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_systems.yaml/main/AllModelsH5.zip)
+[MSD Chain N100](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_gugercin_msd_systems.yaml/main/GugercinN100H5.zip) <br>
+[MSD Chain N1000](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_gugercin_msd_systems.yaml/main/GugercinN1000H5.zip) <br>
+[MSD Chain N20000](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_gugercin_msd_systems.yaml/main/GugercinN20000H5.zip) <br>
+[All MSD Chain Models](https://nightly.link/Amanibus/PortHamiltonianBenchmarkSystems/workflows/create_gugercin_msd_systems.yaml/main/AllModelsH5.zip)
 
 </td>
 
