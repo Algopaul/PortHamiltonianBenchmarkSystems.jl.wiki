@@ -6,7 +6,11 @@ Two-field poroelasticity models and related multiple-network models appear in ge
 
 <img src="https://render.githubusercontent.com/render/math?math=\partial_t(\alpha \nabla \cdot u %2B \frac{1}{M} p) - \nabla \cdot (\frac{\kappa}{\nu} \nabla p) = g,">
 </p>
-where ...explain variable names.
+where ...
+
+#### Todo
+* explain variable names
+* explain how model is obtained
 
 ***
 ### Download-Versions
