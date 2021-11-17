@@ -57,7 +57,7 @@ Transfer Function <br>
 <td>
 
 
-<img width="500" style="float: right;" src="https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/blob/main/assets/gugercin.png">
+<img width="500" style="float: right;" src="https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/blob/main/assets/poromodel.png">
 
 </td>
 </tr>
