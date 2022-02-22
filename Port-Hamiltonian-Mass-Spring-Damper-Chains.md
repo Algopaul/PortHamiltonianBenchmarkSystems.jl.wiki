@@ -1,7 +1,8 @@
 This benchmark is the mass-spring-damper chain presented in Gug2012
 [[Bibfile]](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/blob/7c7e588f9bd67ba4a5c67ac37768c9c43021e6e6/bibliography.tex#L9-L17) and illustrated in (link auf Figure).
 
-The chain consists of $'N'$ 
+The chain consists of 
+<img src="https://render.githubusercontent.com/render/math?math=N">
 
 ***
 <table>
