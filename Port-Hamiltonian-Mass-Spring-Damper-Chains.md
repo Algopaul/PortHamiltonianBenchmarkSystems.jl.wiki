@@ -2,7 +2,7 @@ This benchmark is the mass-spring-damper chain presented in Gug2012
 [[Bibfile]](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/blob/7c7e588f9bd67ba4a5c67ac37768c9c43021e6e6/bibliography.tex#L9-L17) and illustrated in (link auf Figure).
 
 The chain consists of 
-<img src="https://render.githubusercontent.com/render/math?math=N">
+<img src="https://render.githubusercontent.com/render/math?math=N = \frac{n}{2}"> masses <img src="https://render.githubusercontent.com/render/math?math=m_1,\,\ldots,\,m_{n/2}"> that are each connected with their neighboring masses by springs with spring constants <img src="https://render.githubusercontent.com/render/math?math=k_1,\,\ldots,\,k_{n/2}">. The last mass <img src="https://render.githubusercontent.com/render/math?math=m_{n/2}"> is connected to a wall via the spring <img src="https://render.githubusercontent.com/render/math?math=k_{n/2}"> while at the first mass <img src="https://render.githubusercontent.com/render/math?math=m_1"> an external force <img src="https://render.githubusercontent.com/render/math?math=u_1"> is applied. 
 
 ***
 <table>
