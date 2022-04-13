@@ -1,3 +1,5 @@
+DEPRECATED: Refer to our [documentation](https://algopaul.github.io/PortHamiltonianBenchmarkSystems/) for explanations of the benchmark systems.
+
 ***
 
 [Mass Spring Damper Chain Models](https://github.com/Amanibus/PortHamiltonianBenchmarkSystems/wiki/Port-Hamiltonian-Mass-Spring-Damper-Chains)
